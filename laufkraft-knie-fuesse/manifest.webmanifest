@@ -1,0 +1,17 @@
+{
+  "name": "Laufkraft – Knie & Füße",
+  "short_name": "Laufkraft",
+  "description": "Ca. 30 Minuten: Krafttraining für Läufer – Knie, Hüfte, Waden und Füße in 3 Levels plus Seitentest.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f3ec",
+  "theme_color": "#f7f3ec",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
